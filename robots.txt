@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jeff8as-bit.github.io/FAITH/sitemap.xml
